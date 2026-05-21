@@ -1,0 +1,24 @@
+# netlify.toml
+# Netlify Configuration for Shree Rang Dental Clinic Vite React App
+
+[build]
+  # Directory containing the production-ready build assets
+  publish = "dist"
+
+  # Command used to compile the application
+  command = "npm run build"
+
+# Redirect rules to enable graceful client-side routing and prevent 404s on page refresh
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# OPTIONAL: Configure headers for caching and security best-practices
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "no-referrer"
+    Content-Security-Policy = "upgrade-insecure-requests"

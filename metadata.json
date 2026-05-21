@@ -1,0 +1,6 @@
+{
+  "name": "Shree Rang Dental Clinic",
+  "description": "Dr Monali Shah – Shree Rang Dental Clinic & Implant Center in Vadodara, Gujarat. Advanced implants, root canals, and cosmetic smile custom transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
